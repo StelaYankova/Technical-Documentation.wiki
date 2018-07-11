@@ -46,7 +46,7 @@ Logic chart can be used for preparations and summarizing a topic. For example it
 The same as logic chart (right), but the branches are on the left side.
 
 ## Timeline
-A timeline chart can be user for displaying list of events in chronological order. It is nice for planning and summarising an event for example.
+A timeline chart can be used for displaying list of events in chronological order. It is nice for planning and summarising an event for example.
 
 ### Timeline horizontal
 ![](https://user-images.githubusercontent.com/24476144/42595063-b5bf19ee-8559-11e8-8b06-bd17d170b51f.png)
