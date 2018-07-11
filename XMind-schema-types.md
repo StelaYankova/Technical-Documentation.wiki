@@ -55,7 +55,7 @@ A timeline chart can be used for displaying list of events in chronological orde
 ![](https://user-images.githubusercontent.com/24476144/42595089-c86dcc20-8559-11e8-8972-b2790e93dda3.png)
 
 ## Fishbone
-Fishbone is often used for analyzation in project management. You can break the different factors in a project, such as people, process, equipment, etc easily and set their characteristics and functionalities visual clearly.
+Fishbone is often used for analyzation in project management. You can break down the different factors in a project, such as people, process, equipment, etc. easily and set their characteristics and functionalities visual clearly.
 
 ### Fishbone (Left headed)
 ![](https://user-images.githubusercontent.com/24476144/42595131-e9f07fdc-8559-11e8-98e7-169893f16ed6.png)
