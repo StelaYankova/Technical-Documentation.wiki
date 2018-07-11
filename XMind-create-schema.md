@@ -12,3 +12,10 @@ We can add topic, by clicking the right mouse button on the parent topic.
 
 The result is:
 ![](https://user-images.githubusercontent.com/24476144/42594606-5f940ecc-8558-11e8-8c3b-db3d5fa76226.png)
+
+### Add subtopic
+After adding a topic, we can create subtopic. It is visualized smaller than the topic and has different layout.
+![](https://user-images.githubusercontent.com/24476144/42594630-7a9654be-8558-11e8-8dde-35e4f7db5052.png)
+
+When clicking the selected button the result is as follows:
+![](https://user-images.githubusercontent.com/24476144/42594644-89d0e5a2-8558-11e8-8b7a-0b669763615e.png)
