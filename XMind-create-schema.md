@@ -22,7 +22,6 @@ When clicking the selected button the result is as follows:
 
 ### Callout
 The callout is very interesting option. It gives us the opportunity to write down comments, describing our ideas.
-![](https://user-images.githubusercontent.com/24476144/42594644-89d0e5a2-8558-11e8-8b7a-0b669763615e.png)
-
+![](https://user-images.githubusercontent.com/24476144/42594660-975f38e0-8558-11e8-89c5-c3df6a6ea777.png)
 It appears like this:
 ![](https://user-images.githubusercontent.com/24476144/42594677-a419ade0-8558-11e8-9cd0-b7aa036153c9.png)
