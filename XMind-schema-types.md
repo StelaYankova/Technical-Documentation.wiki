@@ -1,6 +1,9 @@
 # Editing schema types
 We can change the schema layout whenever we decide. The schema types are shown below.
 
+## Map
+Used in the example in page "Create XMind schema". Here 3 branches are standing on the right of the root. The others are put on the left by default, their count doesn't matter. This map is not balanced.
+
 ## Balanced Map (up to down)
 ![](https://user-images.githubusercontent.com/24476144/42594724-c2d8f63c-8558-11e8-963f-cb8623d42d15.png)
 ![](https://user-images.githubusercontent.com/24476144/42594747-d416c370-8558-11e8-8f49-d9659b57d458.png)
