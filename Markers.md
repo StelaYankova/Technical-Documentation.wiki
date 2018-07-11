@@ -1,7 +1,9 @@
 # Markers
 The markers in XMind can help us make the whole mind map easier to read and understand. 
+
 ![mindMap](https://user-images.githubusercontent.com/24476144/42597207-b8f59442-8560-11e8-86cc-cac9621e5db7.png)
 In order to use the markers the user should click with the right mouse button and select the "Markers" button, which opens a drop down list with all the markers available.
+
 ![mindMap](https://user-images.githubusercontent.com/24476144/42599217-331cc8b6-8567-11e8-8fdb-ed50b843649b.png) 
 There are 10 types of markers that we can use:
  
