@@ -1,6 +1,8 @@
 **Markers**
 # 
-The markers in XMind can help us make the whole mind map easier to read and understand. There are 10 types of markers that we can use: 
+The markers in XMind can help us make the whole mind map easier to read and understand. 
+![mindMap](https://user-images.githubusercontent.com/24476144/42597207-b8f59442-8560-11e8-86cc-cac9621e5db7.png)
+There are 10 types of markers that we can use: 
 ### 
 1._Task Priority_ - it is a number in a box, that shows the priority of the field. With highest priority is number one, it is marked with red colour, with the lowest priority is number 9, marked with grey colour. The numbers from 5 to 9 are all grey, which shows that the priority of the field, marked with one of these is not high. The numbers 1 to 4 are marked with different colours, which shows that the fields with such a marker are with high priority and they can be easily seen in the mind map.
 ###
