@@ -48,21 +48,30 @@ Logic chart can be used for preparations and summarizing a theme. For example it
 ### Logic chart (left)
 The same as logic chart (right), but the branches are on the left side
 
-## Timeline horizontal
+## Timeline
+A timeline chart can be user for displaying list of events in chronological order. It is nice for planning and summarising an event for example.
+
+### Timeline horizontal
 ![](https://user-images.githubusercontent.com/24476144/42595046-a8e1be20-8559-11e8-86fe-f4f86130cf14.png)
 ![](https://user-images.githubusercontent.com/24476144/42595063-b5bf19ee-8559-11e8-8b06-bd17d170b51f.png)
 
 ### Timeline vertical
 ![](https://user-images.githubusercontent.com/24476144/42595089-c86dcc20-8559-11e8-8972-b2790e93dda3.png)
 
-## Fish bone (Left headed)
+## Fishbone
+Fishbone is often used analyzation in project management. You can break the different factors in the projects, such as people, process, equipment, etc easily and set their characteristics and functionalities visual clearly
+
+### Fishbone (Left headed)
 ![](https://user-images.githubusercontent.com/24476144/42595112-d990244e-8559-11e8-8bd9-dea74101f237.png)
 ![](https://user-images.githubusercontent.com/24476144/42595131-e9f07fdc-8559-11e8-98e7-169893f16ed6.png)
 
-### Fish bone (Right headed)
+### Fishbone (Right headed)
 ![](https://user-images.githubusercontent.com/24476144/42595145-f8ee7980-8559-11e8-8c4a-ba3338fb858e.png)
 
-## Matrix (Row)
+## Matrix
+The matrix schema is used for bigger schemas with lots of details and inner details. The visualization is in table form.
+ 
+### Matrix (Row)
 ![](https://user-images.githubusercontent.com/24476144/42595159-07627caa-855a-11e8-8e7a-41ed23da6513.png)
 ![](https://user-images.githubusercontent.com/24476144/42595173-15693fbe-855a-11e8-8460-447aa32486d1.png)
 
