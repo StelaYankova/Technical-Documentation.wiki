@@ -8,6 +8,7 @@ There are 10 types of markers that we can use:
 ![mindMap](https://user-images.githubusercontent.com/24476144/42597410-502fa398-8561-11e8-988d-57a322b9747f.png)
 ###
 2. _Faces_ - that is an emoticon with a face, that represents a human emotion. The user can choose from 7 different faces. The usage of this marker allows the creator of the mind map to express his feelings fully and easy.
+![mindMap](https://user-images.githubusercontent.com/24476144/42597432-62e0ae7e-8561-11e8-8a04-4aa2d8b97b01.png)
 ###
 3. _Task progress_ - this marker shows the progress of some activity. There are 7 circles that are partially filled, which shows what part of the activity is done and what part should be done in the future. There are 2 more circles, one with an triangle in it like the button play, which shows that the activity starts now and one that shows that the activity is done.
 ###
