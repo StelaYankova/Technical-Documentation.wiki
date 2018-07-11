@@ -1,4 +1,5 @@
 **Sort**
+# 
 In order to access this function the user should click with the right mouse key and hit the sort button, which opens 3 options, that allow him to sort the mind map by 3 criteria: by title, by priority, by modified time.
 ![](https://user-images.githubusercontent.com/24476144/42598837-086d894e-8566-11e8-9130-e898049e4e72.png)
 # 
