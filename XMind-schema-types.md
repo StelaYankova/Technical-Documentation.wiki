@@ -37,7 +37,7 @@ This schema looks like a tree with multiple branches. It can be used to break do
 The same as tree chart (right), but the branches are on the left side.
 
 ## Logic chart
-Logic chart can be used for preparations and summarizing a theme. For example it is very nice for preparing e presentation in front of a public or a demo.
+Logic chart can be used for preparations and summarizing a topic. For example it is very nice for preparing a presentation in front of a public or a demo.
 
 ### Logic chart (right)
 ![](https://user-images.githubusercontent.com/24476144/42595014-983a0320-8559-11e8-9361-786609d45f58.png)
