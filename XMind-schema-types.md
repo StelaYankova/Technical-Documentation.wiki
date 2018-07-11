@@ -1,5 +1,5 @@
 # Editing schema types
-We can change the schema layout whenever we decide. We can choose them by clicking the rights mouse button somewhere on the schema and selecting "Structure". 
+We can change the schema layout whenever we decide. We can choose them by clicking the right mouse button somewhere on the schema and selecting "Structure". 
 ![](https://user-images.githubusercontent.com/24476144/42598966-75b9526c-8566-11e8-9d01-da7fd79ef696.png)
 The schema types are shown below.
 
