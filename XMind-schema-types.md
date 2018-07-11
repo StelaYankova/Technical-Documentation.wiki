@@ -19,7 +19,7 @@ Autoarranges the topic positions based on the quantity. This type of schema is b
 The opposite of Balanced Map (clockwize)
 
 ## Org chart
-This kind of schema is used mainly to present some hierarchy. For example for positions in a company.
+This kind of schema is used mainly for presenting some hierarchy. For example for positions in a company.
 
 ### Org chart (up to down)
 ![](https://user-images.githubusercontent.com/24476144/42594888-38b47606-8559-11e8-97a2-5d5f690dce75.png)
@@ -36,7 +36,7 @@ This schema looks like a tree with multiple branches. It can be used to break do
 ![](https://user-images.githubusercontent.com/24476144/42594981-7b51baaa-8559-11e8-88a1-865e0a881733.png)
 
 ### Tree chart (left)
-The same as tree chart (right), but the branches are on the left side
+The same as tree chart (right), but the branches are on the left side.
 
 ## Logic chart
 Logic chart can be used for preparations and summarizing a theme. For example it is very nice for preparing e presentation in front of a public or a demo.
@@ -46,7 +46,7 @@ Logic chart can be used for preparations and summarizing a theme. For example it
 ![](https://user-images.githubusercontent.com/24476144/42595014-983a0320-8559-11e8-9361-786609d45f58.png)
 
 ### Logic chart (left)
-The same as logic chart (right), but the branches are on the left side
+The same as logic chart (right), but the branches are on the left side.
 
 ## Timeline
 A timeline chart can be user for displaying list of events in chronological order. It is nice for planning and summarising an event for example.
@@ -59,7 +59,7 @@ A timeline chart can be user for displaying list of events in chronological orde
 ![](https://user-images.githubusercontent.com/24476144/42595089-c86dcc20-8559-11e8-8972-b2790e93dda3.png)
 
 ## Fishbone
-Fishbone is often used analyzation in project management. You can break the different factors in the projects, such as people, process, equipment, etc easily and set their characteristics and functionalities visual clearly
+Fishbone is often used analyzation in project management. You can break the different factors in the projects, such as people, process, equipment, etc easily and set their characteristics and functionalities visual clearly.
 
 ### Fishbone (Left headed)
 ![](https://user-images.githubusercontent.com/24476144/42595112-d990244e-8559-11e8-8bd9-dea74101f237.png)
