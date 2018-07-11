@@ -1,5 +1,5 @@
 # Creating basic XMind schema
-You can see the schema types, by clicking the home button. ![](https://user-images.githubusercontent.com/24476144/42595979-baaef8ae-855c-11e8-9e0d-04519e4c4c7d.png)
+You can see the schema types, by clicking the home button ![](https://user-images.githubusercontent.com/24476144/42595979-baaef8ae-855c-11e8-9e0d-04519e4c4c7d.png)
 It will show you the schema type, which XMind provides by default.
 ![](https://user-images.githubusercontent.com/24476144/42594411-c95dacb0-8557-11e8-847f-55791889ad74.png)
 I will choose the "Map" for the example.
